@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MINECRAFT DOWNLOAD</title>
+
+
+  <!-- Minecraft-style font -->
+  <link href="https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap" rel="stylesheet">
+
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Kdam Thmor Pro", sans-serif;
+      background: #b30000; /* RED BACKGROUND */
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+
+    /* ===== Minecraft Navigation Menu ===== */
+    nav {
+      background: #111;
+      padding: 15px 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 3px solid #00ff00;
+    }
+    nav a {
+      color: #00ff00;
+      text-decoration: none;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: white;
+      text-shadow: 0 0 10px #00ff00;
+    }
+
+
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+
+    /* ===== Logo Animation ===== */
+    .logo {
+      width: 180px;
+      animation: float 3s infinite ease-in-out;
+      margin-top: 20px;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+
+
+    h1 {
+      font-size: 3em;
+      color: #00ff00;
+      text-shadow: 2px 2px 4px #000;
+    }
+
+
+    /* ===== Download Button ===== */
+    .download-btn {
+      display: inline-block;
+      padding: 15px 30px;
+      margin-top: 20px;
+      background: #00aa00;
+      color: white;
+      font-size: 1.3em;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: 0.3s;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+    .download-btn:hover {
+      background: #00ff00;
+      color: black;
+    }
+
+
+    .section {
+      margin-top: 50px;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 25px;
+      border-radius: 15px;
+    }
+
+
+    /* ===== Screenshots Gallery ===== */
+    .screenshots img {
+      width: 90%;
+      max-width: 350px;
+      margin: 10px;
+      border-radius: 12px;
+      border: 2px solid #00ff00;
+      transition: 0.3s;
+    }
+    .screenshots img:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 15px #00ff00;
+    }
+
+
+    ul {
+      list-style: none;
+      padding: 0;
+      font-size: 1.2em;
+      text-align: left;
+      display: inline-block;
+    }
+
+
+    /* ===== Footer ===== */
+    footer {
+      margin-top: 50px;
+      background: #111;
+      padding: 20px;
+      color: #00ff00;
+      border-top: 3px solid #00ff00;
+    }
+
+
+    /* ===== Particle Effects ===== */
+    .particle {
+      position: fixed;
+      width: 8px;
+      height: 8px;
+      background: #00ff00;
+      opacity: 0.8;
+      top: -10px;
+      border-radius: 2px;
+      animation: fall linear infinite;
+      z-index: 0;
+    }
+
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(120vh) rotate(360deg); }
+    }
+
+
+    @media(max-width: 600px) {
+      h1 { font-size: 2.2em; }
+      .download-btn { font-size: 1.1em; }
+      nav { gap: 15px; }
+    }
+  </style>
+</head>
+
+
+<body>
+
+
+  <!-- ===== Navigation Menu ===== -->
+  <nav>
+    <a href="#download">Download</a>
+    <a href="#about">About</a>
+    <a href="#screens">Screenshots</a>
+    <a href="#tips">Tips</a>
+  </nav>
+
+
+  <div class="container">
+
+
+    <!-- Logo -->
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/5/51/Minecraft_logo.svg" alt="Minecraft Logo">
+
+
+    <!-- Title -->
+    <h1 id="download">MINECRAFT DOWNLOAD</h1>
+
+
+    <!-- Download Button (Official Link) -->
+    <a class="download-btn" 
+       href="https://www.minecraft.net/en-us/download"
+       target="_blank">
+       DOWNLOAD FROM OFFICIAL WEBSITE
+    </a>
+
+
+    <!-- About Section -->
+    <div class="section" id="about">
+      <h2>ABOUT MINECRAFT</h2>
+      <p>
+        Minecraft is a sandbox adventure game where you can build, explore,
+        survive, and create anything you imagine using blocks. Enjoy endless
+        worlds, exciting mobs, and powerful tools!
+      </p>
+    </div>
+
+
+    <!-- Screenshots -->
+    <div class="section screenshots" id="screens">
+      <h2>MINECRAFT SCREENSHOTS</h2>
+
+
+      <!-- 4 screenshots -->
+      <img src="https://www.minecraft.net/content/dam/games/minecraft/key-art/MC_hero_image.jpg" alt="">
+      <img src="https://www.minecraft.net/content/dam/games/minecraft/screenshots/e9e02ba9a38e2fb6d61aa3fb5af9b28c-Minecraft_103.jpg" alt="">
+      <img src="https://www.minecraft.net/content/dam/games/minecraft/screenshots/Update_Aquatic_3.jpg" alt="">
+      <img src="https://www.minecraft.net/content/dam/games/minecraft/screenshots/CavesandCliffs_5.jpg" alt="">
+    </div>
+
+
+    <!-- Tips -->
+    <div class="section" id="tips">
+      <h2>TIPS & TRICKS</h2>
+      <ul>
+        <li>✔ Always carry a bed to avoid long respawns.</li>
+        <li>✔ Use shields—they can block nearly all damage.</li>
+        <li>✔ Dig *straight down* only in 2-block method to stay safe.</li>
+        <li>✔ Breed animals early to have an infinite food supply.</li>
+        <li>✔ Keep torches handy to stop mobs spawning.</li>
+      </ul>
+    </div>
+
+
+  </div>
+
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    © 2025 Minecraft Fan Page • Made by Mukesh  
+  </footer>
+
+
+  <!-- ===== Particle Script ===== -->
+  <script>
+    function createParticle() {
+      const particle = document.createElement("div");
+      particle.classList.add("particle");
+
+
+      particle.style.left = Math.random() * 100 + "vw";
+
+
+      const size = Math.random() * 6 + 4;
+      particle.style.width = size + "px";
+      particle.style.height = size + "px";
+
+
+      particle.style.animationDuration = Math.random() * 3 + 3 + "s";
+
+
+      document.body.appendChild(particle);
+
+
+      setTimeout(() => {
+        particle.remove();
+      }, 6000);
+    }
+
+
+    setInterval(createParticle, 200);
+  </script>
+
+
+</body>
+</html>
